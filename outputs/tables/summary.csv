@@ -1,0 +1,15 @@
+metric,value
+events (after dedup),2755641.0
+unique visitors,1407580.0
+sessions (30-min gap),1761675.0
+viewers,1404179.0
+carters,37722.0
+buyers,11719.0
+view_to_cart_pct_visitor,2.69
+cart_to_txn_pct_visitor,31.07
+overall_pct_visitor,0.835
+cart_abandonment_pct_visitor,71.96
+cart_abandonment_pct_session,72.83
+single_event_sessions_pct,78.3
+visitors_active_on_gt_1_date_pct,10.21
+events_with_known_category_pct,90.73

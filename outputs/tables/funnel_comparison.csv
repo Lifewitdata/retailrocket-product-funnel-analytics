@@ -1,0 +1,4 @@
+step,events,visitors,sessions,event_step_pct,visitor_step_pct,session_step_pct
+view,2664218,1404179,1755781,,,
+addtocart,68966,37722,43924,2.59,2.69,2.5
+transaction,22457,11719,14297,32.56,31.07,32.55

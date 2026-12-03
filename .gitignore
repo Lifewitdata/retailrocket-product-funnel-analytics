@@ -1,0 +1,15 @@
+# Raw data is never committed — it is ~1 GB and downloaded by each user.
+# See data/README.md for the download steps and the row-count checks.
+data/*.csv
+data/*.zip
+data/*.parquet
+*.csv.gz
+# Notebook checkpoints and caches
+.ipynb_checkpoints/
+__pycache__/
+.pytest_cache/
+.venv/
+venv/
+# OS / editor noise
+.DS_Store
+Thumbs.db
